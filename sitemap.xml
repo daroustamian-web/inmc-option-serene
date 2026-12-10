@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://inmc-option-1.vercel.app/</loc>
+    <loc>https://www.integrativenaturalmedicalclinic.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://inmc-option-1.vercel.app/hbot.html</loc>
+    <loc>https://www.integrativenaturalmedicalclinic.com/hbot.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://inmc-option-1.vercel.app/about.html</loc>
+    <loc>https://www.integrativenaturalmedicalclinic.com/about.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://inmc-option-1.vercel.app/testimonials.html</loc>
+    <loc>https://www.integrativenaturalmedicalclinic.com/testimonials.html</loc>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://inmc-option-1.vercel.app/blog.html</loc>
+    <loc>https://www.integrativenaturalmedicalclinic.com/blog.html</loc>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
   </url>
